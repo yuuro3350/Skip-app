@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20T00:00:00Z",
+  "globalSettings": {
+    "maxTextLength": 40,
+    "cooldownMs": 2500,
+    "scanThrottleMs": 400
+  },
+  "defaultKeywords": [
+    "skip ads",
+    "skip ad",
+    "skip intro",
+    "skip recap",
+    "skip opening",
+    "skip",
+    "ข้ามโฆษณา",
+    "ข้ามบทนำ",
+    "ข้ามช่วงเปิด",
+    "ข้ามสรุป",
+    "ข้าม"
+  ],
+  "nextEpisodeKeywords": [
+    "next episode",
+    "play next episode",
+    "next ep",
+    "ตอนต่อไป",
+    "ตอนถัดไป",
+    "เล่นตอนถัดไป"
+  ],
+  "apps": [
+    {
+      "name": "YouTube",
+      "packageName": "com.google.android.youtube",
+      "enabled": true,
+      "extraKeywords": ["skip ads"],
+      "viewIds": [
+        "com.google.android.youtube:id/skip_ad_button",
+        "com.google.android.youtube:id/skip_ads_button"
+      ],
+      "regexPatterns": []
+    },
+    {
+      "name": "Netflix",
+      "packageName": "com.netflix.mediaclient",
+      "enabled": true,
+      "extraKeywords": ["skip intro", "skip recap", "ข้ามบทนำ"],
+      "viewIds": [],
+      "regexPatterns": []
+    },
+    {
+      "name": "Prime Video",
+      "packageName": "com.amazon.avod.thirdpartyclient",
+      "enabled": true,
+      "extraKeywords": ["skip intro", "skip recap"],
+      "viewIds": [],
+      "regexPatterns": []
+    },
+    {
+      "name": "Disney+",
+      "packageName": "com.disney.disneyplus",
+      "enabled": true,
+      "extraKeywords": ["skip intro", "skip recap"],
+      "viewIds": [],
+      "regexPatterns": []
+    },
+    {
+      "name": "Disney+ Hotstar",
+      "packageName": "in.startv.hotstar.dplus",
+      "enabled": true,
+      "extraKeywords": ["skip intro", "skip recap", "ข้ามบทนำ"],
+      "viewIds": [],
+      "regexPatterns": []
+    },
+    {
+      "name": "WeTV",
+      "packageName": "com.tencent.qqlivei18n",
+      "enabled": true,
+      "extraKeywords": ["skip intro", "skip opening", "ข้ามช่วงเปิด", "跳过片头", "跳過片頭"],
+      "viewIds": [],
+      "regexPatterns": []
+    },
+    {
+      "name": "iQIYI",
+      "packageName": "com.iqiyi.i18n",
+      "enabled": true,
+      "extraKeywords": ["skip intro", "skip opening", "跳过片头"],
+      "viewIds": [],
+      "regexPatterns": []
+    },
+    {
+      "name": "Viu",
+      "packageName": "com.vuclip.viu",
+      "enabled": true,
+      "extraKeywords": ["skip intro", "skip recap"],
+      "viewIds": [],
+      "regexPatterns": []
+    },
+    {
+      "name": "TrueID",
+      "packageName": "com.tdcm.trueidapp",
+      "enabled": true,
+      "extraKeywords": ["ข้ามโฆษณา", "skip ads"],
+      "viewIds": [],
+      "regexPatterns": ["ข้ามโฆษณา\\s*\\(?\\d+\\s*(วิ|วินาที)?\\)?"]
+    },
+    {
+      "name": "Crunchyroll",
+      "packageName": "com.crunchyroll.crunchyroid",
+      "enabled": true,
+      "extraKeywords": ["skip intro", "skip recap"],
+      "viewIds": [],
+      "regexPatterns": []
+    },
+    {
+      "name": "bilibili",
+      "packageName": "com.bilibili.app.in",
+      "enabled": true,
+      "extraKeywords": ["跳过", "跳過"],
+      "viewIds": [],
+      "regexPatterns": ["跳[过過]\\s*\\d*"]
+    }
+  ]
+}
